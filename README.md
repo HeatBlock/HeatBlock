@@ -15,13 +15,11 @@ A powerful and easy-to-use Minecraft server status checker with both API and UI 
 
 Here are the publicly available instances:
 
-| Location | URL | Provider |
-|----------|-----|----------|
+| Location | URL |
+|----------|-----|
 | Singapore | [sg.heatblock.esb.is-a.dev](https://sg.heatblock.esb.is-a.dev) | Railway |
-| USA | [us.heatblock.esb.is-a.dev](https://us.heatblock.esb.is-a.dev) | Huggingface |
 | India | [in.heatblock.esb.is-a.dev](https://in.heatblock.esb.is-a.dev) | Vercel |
 | Germany | [de.heatblock.esb.is-a.dev](https://de.heatblock.esb.is-a.dev) | Render |
-| France | [heatblock.skyexplorewt.xyz](https://heatblock.skyexplorewt.xyz) | Self-hosted by [@SkyExploreWasTaken](https://github.com/SkyExploreWasTaken) |
 
 ## Self-Hosting
 
